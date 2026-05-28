@@ -7,7 +7,7 @@ from aiogram.fsm.state import State, StatesGroup
 from aiogram.filters import CommandStart
 
 # 🔒 FAQAT ADMIN KIRISHI UCHUN SHAXSIY ID RAQAMINGIZ
-ADMIN_ID = 713876486
+ADMIN_ID = 5195264704
 
 
 # ---- 1. ASOSIY KLAVIATURA TUGMALARI ----
